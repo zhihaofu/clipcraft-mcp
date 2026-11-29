@@ -1,0 +1,12 @@
+{
+  "time-tunnel": {"name":"时光隧道","footage":"朝前行走、能看到路的单段视频"},
+  "building-grow": {"name":"建筑生长","footage":"固定机位的横屏楼群，或几段横屏建筑镜头"},
+  "color-reboot": {"name":"重启色彩","footage":"色彩丰富且有多个场景的视频"},
+  "doodle-line": {"name":"手绘涂鸦","footage":"主体清楚、镜头固定或缓慢移动"},
+  "talk-layout": {"name":"口播排版","footage":"口播视频加讲稿或 SRT，可选演示素材"},
+  "paper-tear": {"name":"撕纸拼贴","footage":"横屏固定镜头，主体和背景容易区分"},
+  "zone-light": {"name":"分区点亮","footage":"有窗户、墙面或梯田等明显分区的视频"},
+  "pixel-reveal": {"name":"像素还原","footage":"有多个明亮场景的视频"},
+  "piano-beat": {"name":"钢琴卡点","footage":"镜头和色彩变化明显的视频，可选音乐"},
+  "kill-bill-fold": {"name":"夕阳折叠","footage":"主体清楚的横屏固定建筑或风景镜头"}
+}
