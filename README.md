@@ -2,6 +2,8 @@
 
 Clipcraft lets an AI agent discover video effect templates and read their usage guides. Rendering runs locally on your computer. The MCP server does not upload footage.
 
+Download: [latest GitHub release](https://github.com/zhihaofu/clipcraft-mcp/releases/latest/download/clipcraft-mcp.zip).
+
 ## Codex setup
 
 1. Download and unzip the MCP package. Keep the `clipcraft-mcp` folder in a stable location.
@@ -30,6 +32,8 @@ The MCP server itself uses Python’s standard library. MCP provides the catalog
 ## 中文说明
 
 本地 MCP 为 Agent 提供模板目录和使用指南，视频由 Agent 在你的电脑上处理，素材不会上传。
+
+下载：[GitHub 最新版本](https://github.com/zhihaofu/clipcraft-mcp/releases/latest/download/clipcraft-mcp.zip)。
 
 解压后在终端执行以下命令，把路径改成 `server.py` 的真实绝对路径：
 
